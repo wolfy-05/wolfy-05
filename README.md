@@ -1,16 +1,50 @@
-## Hi there 👋
+## 👋 Hola, soy Alejandro
 
-<!--
-**wolfy-05/wolfy-05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador apasionado por crear soluciones eficientes y aprender nuevas tecnologías.
 
-Here are some ideas to get you started:
+### 🚀 Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Frontend
+- TypeScript
+- Next.js
+- React
+- Bun
+- Tailwind CSS
+- React Hook Form
+- Zod
+- Recharts
+- Radix UI
+- Vitest
+- ESLint
+
+#### Backend
+- Node.js
+- NestJS
+- Express
+- TypeORM
+- Sequelize
+- PostgreSQL
+- JWT
+- bcrypt
+- Nodemailer
+- Swagger
+- Jest
+- Prettier
+- Oxlint
+
+#### Herramientas
+- Git
+- GitHub
+- Markdown
+- OpenAPI
+
+### 🌱 Actualmente
+- Mejorando mis habilidades de desarrollo backend y frontend
+- Construyendo aplicaciones con Next.js, NestJS y PostgreSQL
+- Explorando nuevas herramientas y tecnologías
+- Trabajando en proyectos personales
+
+### 📫 Contacto
+- GitHub: [@wolfy-05](https://github.com/wolfy-05)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=wolfy-05)](https://git.io/streak-stats)
